@@ -73,7 +73,7 @@ You cannot press the hotkey or use Yazi for the user. Ask them to press Cmd+Alt+
 |---|---|
 | No iTerm2 window | Hotkey not loaded: check `#hs.hotkey.getHotkeys()`, check `require("yazi-picker")` is in init.lua, then reload with `hs -c 'hs.reload()'` |
 | iTerm2 window stays open after the pick | iTerm2 → Settings → Profiles → Session: set it to close the session when it ends |
-| Dialog doesn't fill in, or the typing is garbled | Delays too short for that app: increase the `hs.timer.doAfter` values (0.3 / 0.4 / 0.3) |
+| Dialog doesn't fill in, or the typing is garbled | Delays too short for that app: increase the `hs.timer.doAfter` values (0.3 / 0.4 / 0.5 / 0.5) |
 | Yazi shows "command not found" | Wrong `YAZI` path: see step 1 |
 
 Reload after every edit: `hs -c 'hs.reload()'`.
